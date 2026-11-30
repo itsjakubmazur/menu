@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T11:08:22.691Z",
+  "restaurants": [
+    {
+      "id": "suzies",
+      "name": "Suzie's Steak Pub",
+      "menickaId": 3830,
+      "url": "https://www.menicka.cz/3830-suzies-steak-pub.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "Pórkový krém s  krutonky",
+          "price": "",
+          "isSoup": true
+        },
+        {
+          "number": "1.",
+          "name": "200g Penne v hříbkové omáčce  s filírovanou panenskou svíčkovou, rukolou a parmazánem",
+          "price": "175 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "2.",
+          "name": "200g  Smažená gouda podávaná s vařenými bramborami s máslem a petrželkou, naše tatarská omáčka",
+          "price": "179 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "3.",
+          "name": "150g Hovězí květová špička  s tradiční rajskou omáčkou a houskovými knedlíky",
+          "price": "179 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "4.",
+          "name": "200g Kuřecí závitky plněné  ricottou a sušenou parmskou šunkou, bramborové hranolky, uzená majonéza",
+          "price": "185 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "5.",
+          "name": "150g Telecí pavouček z grilu /předem marinovaný/ podávaný s restovanými fazolkami se slaninou, bramborovými kroketami a chedarovou omáčkou",
+          "price": "195 Kč",
+          "isSoup": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "seminar",
+      "name": "Hostinec U Semináru",
+      "menickaId": 3197,
+      "url": "https://www.menicka.cz/3197-hostinec-u-seminaru.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "0, 25 l Zeleninový krém",
+          "price": "",
+          "isSoup": true
+        },
+        {
+          "number": "1.",
+          "name": "150g Křehká vepřová pečeně na cibuli, tymiánu a vinných hroznech, mačkané brambory s máslem, smetanou a meduňkou,  moučník - litý perník s jablky",
+          "price": "185 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "2.",
+          "name": "150g Řecké kuřecí Souvlaki - kuřecí špíz marinovaný v olivovém oleji, limetové šťávě, česneku, mátě a oregánu, pečené brambory s bylinkami a  balzamikovým octem, tzatziki",
+          "price": "195 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "3.",
+          "name": "150g Špikovaná kančí kýta se šípkovou omáčkou a karlovarským  knedlíkem",
+          "price": "285 Kč",
+          "isSoup": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "kormidlo",
+      "name": "U Kormidla",
+      "menickaId": 6690,
+      "url": "https://www.menicka.cz/6690-u-kormidla.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "Čočková polévka s bramborem  1a,9",
+          "price": "",
+          "isSoup": true
+        },
+        {
+          "number": "1.",
+          "name": "Smažené žampiony, vařené y brambory  s máslem, tatarka 1a,3,7",
+          "price": "149 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "2.",
+          "name": "Vepřový steak z  kotlety zapečený se slaninou a čedarem, pečené brambory 1a,7",
+          "price": "149 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "3.",
+          "name": "Kuřecí kung pao, jasmínová rýže 1a,5 (alergen oříšky)",
+          "price": "139 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "4.",
+          "name": "Sekané pečeně,  bramborové pyré, okurek 1a,3,7",
+          "price": "139 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "5.",
+          "name": "Zeleninový salát,  smažená kuřecí křídla 4 ks, dressing, pečivo 1a,3,7",
+          "price": "179 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "6.",
+          "name": "Špagety carbonara, mozzarella  1a,3,7",
+          "price": "139 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "7.",
+          "name": "200g  STEAK Z VEPŘ. PANENKY, AMERICKÉ BRAMBORY S BYLINKAMI, PEPŘ. OMÁČKA 1a,7",
+          "price": "179 Kč",
+          "isSoup": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "laguna",
+      "name": "Restaurace Laguna",
+      "menickaId": 2701,
+      "url": "https://www.menicka.cz/2701-restaurace-laguna.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "Polévka:  Hovězí vývar s hráškovou rýží",
+          "price": "35 Kč",
+          "isSoup": true
+        },
+        {
+          "number": "1.",
+          "name": "Smažené žampiony s vařenými bramborami a tatarskou  omáčkou",
+          "price": "136 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "2.",
+          "name": "Boloňské lasagne",
+          "price": "136 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "3.",
+          "name": "Grilovaná krkovička na medu a hořčici s hranolkami",
+          "price": "148 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "4.",
+          "name": "Kuřecí medailonky s parmazánovou  omáčkou a americkými bramborami",
+          "price": "157 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "5.",
+          "name": "1  ks Pečené baby kuřátko na tymiánu s dušenou rýží a rajčatovým salátem",
+          "price": "172 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "6.",
+          "name": "Mini zákusek (věneček,špička,větrník,kokoska)",
+          "price": "30 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "7.",
+          "name": "Dezert:Čokoládový dort,,Pohádka\"se šlehačkou",
+          "price": "93 Kč",
+          "isSoup": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "garden",
+      "name": "Garden Food Concept",
+      "menickaId": 6361,
+      "url": "https://www.menicka.cz/6361-garden-food-concept.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "Brokolicový  krém se smetanou a parmazánem\n\t1\n\t7\n\t9",
+          "price": "",
+          "isSoup": true
+        },
+        {
+          "number": "1.",
+          "name": "1. 150g Tortilla plněná plátky vepřového gyrosu, rajčaty, salátem,  cibuli a česnekovou majonézou podávaná s francouzskými grenaillemi, slaninový dip\n\t1\n\t3\n\t7",
+          "price": "189 Kč",
+          "isSoup": false
+        },
+        {
+          "number": "2.",
+          "name": "2. 150g Thajské kuřecí červené kari s bambusem, čerstvou zeleninou a  kokosovým mlékem podávané s jasmínovou rýží, bylinky\n\t4\n\t5\n\t6\n\t11",
+          "price": "189 Kč",
+          "isSoup": false
+        }
+      ],
+      "error": null
+    }
+  ]
+}
