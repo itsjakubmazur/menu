@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T16:24:50.315Z",
+  "generatedAt": "2026-12-10T20:21:53.839Z",
   "restaurants": [
     {
       "id": "suzies",
@@ -11,31 +11,31 @@
       "items": [
         {
           "number": "",
-          "name": "Česneková polévka s vejcem, bramborem,  majoránkou a krutonky",
+          "name": "Česneková polévka s vejcem,  bramborem, majoránkou a krutonky",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "200g Spaghetti s  masovými koulemi v omáčce z drcených rajčátek s bazalkou, parmezán",
+          "name": "200g  Spaghetti s masovými koulemi v omáčce z drcených rajčátek s bazalkou, parmezán",
           "price": "175 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "200g Smažený kuřecí Gordon bleu plněný  medovou šunkou a uzeným sýrem podávaný s máslovou bramborovou kaší a znojemským okurkem",
+          "name": "200g Smažený kuřecí Gordon  bleu plněný medovou šunkou a uzeným sýrem podávaný s máslovou bramborovou kaší a znojemským okurkem",
           "price": "179 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "Vepřové výpečky na česneku a cibuli podávané se špenátem,  výpekem, bramborovými knedlíky a smaženou cibulkou",
+          "name": "Vepřové  výpečky na česneku a cibuli podávané se špenátem, výpekem, bramborovými knedlíky a smaženou cibulkou",
           "price": "175 Kč",
           "isSoup": false
         },
         {
           "number": "4.",
-          "name": "200g Suzies burger z hovězího chuck rollu v máslové briochi s karamelizovanou  cibulkou, nakládanou okurkou, BBQ omáčkou, slaninou a sýrem, bramborové dolary a zauzená mayo",
+          "name": "200g Suzies burger z hovězího chuck rollu v máslové briochi s karamelizovanou cibulkou, nakládanou okurkou, BBQ  omáčkou, slaninou a sýrem, bramborové dolary a zauzená mayo",
           "price": "185 Kč",
           "isSoup": false
         },
@@ -57,25 +57,25 @@
       "items": [
         {
           "number": "",
-          "name": "0, 25  l Zeleninová polévka s hráškem a květákem",
+          "name": "0, 25 l Zeleninová polévka s hráškem a květákem",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "150g Grilovaná bavorská sekaná se sýrem a opečenou slaninou, lehký bramborový salát s  červenou cibulí a pažitkou",
+          "name": "150g Grilovaná bavorská sekaná se  sýrem a opečenou slaninou, lehký bramborový salát s červenou cibulí a pažitkou",
           "price": "185 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "150g  Kuřecí roláda plněná žemlovou nádivkou s kaštany a sušenými brusinkami, batátové pyré",
+          "name": "150g Kuřecí roláda  plněná žemlovou nádivkou s kaštany a sušenými brusinkami, batátové pyré",
           "price": "195 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "200g Hovězí líčka dušená na červeném víně  a kořenové zelenině s restovanými žampiony, slaninou a perlovými cibulkami, bramborová kaše",
+          "name": "200g Hovězí líčka dušená na červeném víně a  kořenové zelenině s restovanými žampiony, slaninou a perlovými cibulkami, bramborová kaše",
           "price": "285 Kč",
           "isSoup": false
         }
@@ -97,7 +97,7 @@
         },
         {
           "number": "1.",
-          "name": "Smažený kuřecí řízek CORDON BLEU, vařené  brambory s máslem 1a,3,7",
+          "name": "Smažený  kuřecí řízek CORDON BLEU, vařené brambory s máslem 1a,3,7",
           "price": "149 Kč",
           "isSoup": false
         },
@@ -109,7 +109,7 @@
         },
         {
           "number": "3.",
-          "name": "Kuřecí roláda  sous vide, kari rýže 1a,3",
+          "name": "Kuřecí roláda sous vide, kari rýže 1a,3",
           "price": "139 Kč",
           "isSoup": false
         },
@@ -127,13 +127,13 @@
         },
         {
           "number": "6.",
-          "name": "Kuřecí  maso se zeleninou na paprice, těstoviny penne 1a",
+          "name": "Kuřecí maso se zeleninou na paprice, těstoviny  penne 1a",
           "price": "139 Kč",
           "isSoup": false
         },
         {
           "number": "7.",
-          "name": "200g KUŘECÍ STEAK ZAPEČENÝ S RESTOVANÝMI ŽAMPIONY A NIVOU, AM. BR,",
+          "name": "200g KUŘECÍ STEAK ZAPEČENÝ S RESTOVANÝMI  ŽAMPIONY A NIVOU, AM. BR,",
           "price": "179 Kč",
           "isSoup": false
         }
@@ -149,25 +149,25 @@
       "items": [
         {
           "number": "",
-          "name": "Polévka: Hovězí vývar s  hráškovou rýží",
+          "name": "Polévka: Hovězí vývar s hráškovou rýží",
           "price": "35 Kč",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "Halušky s  brynzou a opečenou slaninou",
+          "name": "Halušky s brynzou a opečenou  slaninou",
           "price": "136 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "Kuřecí  rizoto se zeleninou,strouhaným sýrem,okurek",
+          "name": "Kuřecí rizoto se zeleninou,strouhaným  sýrem,okurek",
           "price": "136 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "Vepřové medailonky se švestkovou omáčkou  a hranolkami",
+          "name": "Vepřové medailonky se švestkovou omáčkou a hranolkami",
           "price": "148 Kč",
           "isSoup": false
         },
@@ -185,7 +185,7 @@
         },
         {
           "number": "6.",
-          "name": "Mini zákusek (věneček,špička,větrník,kokoska)",
+          "name": "Mini zákusek  (věneček,špička,větrník,kokoska)",
           "price": "30 Kč",
           "isSoup": false
         },
@@ -207,19 +207,19 @@
       "items": [
         {
           "number": "",
-          "name": "Kukuřičný krém se slaninou a pestem  ze sušených rajčat\n\t1\n\t7\n\t9",
+          "name": "Kukuřičný krém se slaninou a pestem ze  sušených rajčat\n\t1\n\t7\n\t9",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "1. 150g Silný hovězí guláš s červeným vínem a pravými hřibky podávaný s naším špekovým knedlikem s muškátovým květem a smaženou  cibulkou\n\t7",
+          "name": "1. 150g Silný hovězí guláš s červeným vínem a pravými hřibky podávaný s naším špekovým knedlikem s muškátovým květem a  smaženou cibulkou\n\t7",
           "price": "189 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "2. 150g Filírovaná vepřová panenka marinovaná v  barevném pepři podávaná se zeleninovým ragú s italskou slaninou a čerstvými rajčaty, máslová bramborová kaše, pesto\n\t1\n\t7\n\t9\n\t10\n\t12",
+          "name": "2. 150g Filírovaná vepřová panenka marinovaná v barevném pepři podávaná se zeleninovým  ragú s italskou slaninou a čerstvými rajčaty, máslová bramborová kaše, pesto\n\t1\n\t7\n\t9\n\t10\n\t12",
           "price": "189 Kč",
           "isSoup": false
         }
