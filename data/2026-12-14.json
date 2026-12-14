@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T16:54:50.743Z",
+  "generatedAt": "2026-12-14T21:45:21.631Z",
   "restaurants": [
     {
       "id": "suzies",
@@ -11,37 +11,37 @@
       "items": [
         {
           "number": "",
-          "name": "Čočková polévka s párkem a  bramborem",
+          "name": "Čočková polévka s  párkem a bramborem",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "250g Tradiční šunkofleky  s uzeným masem, hráškem, vaječnou směsí se šlehačkou, nakládaný znojemský okurek",
+          "name": "250g  Tradiční šunkofleky s uzeným masem, hráškem, vaječnou směsí se šlehačkou, nakládaný znojemský okurek",
           "price": "175 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "200g Vepřová pečeně po znojemsku podávaná s  dušenou rýží",
+          "name": "200g Vepřová  pečeně po znojemsku podávaná s dušenou rýží",
           "price": "175 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "200g Smažené květákové hlavičky podávané s vařenými bramborami s pažitkou a  naší tatarskou omáčkou",
+          "name": "200g Smažené  květákové hlavičky podávané s vařenými bramborami s pažitkou a naší tatarskou omáčkou",
           "price": "175 Kč",
           "isSoup": false
         },
         {
           "number": "4.",
-          "name": "200g Chicken wrap /pšeničná  tortilla podávaná marinovanými kuřecími psíčky z grilu, zeleninou, BBQ, sýrem a slaninou/, bramborové hranolky a chilli dip",
+          "name": "200g Chicken wrap /pšeničná tortilla podávaná marinovanými kuřecími psíčky z grilu, zeleninou, BBQ, sýrem  a slaninou/, bramborové hranolky a chilli dip",
           "price": "185 Kč",
           "isSoup": false
         },
         {
           "number": "5.",
-          "name": "150g Hovězí Porthaus /smažená česnekovaná roštěnka v trojobalu/ vařené pařížské brambory s  máslem a pažitkou, okurkový salát",
+          "name": "150g Hovězí Porthaus /smažená česnekovaná roštěnka v trojobalu/ vařené pařížské brambory s máslem a pažitkou, okurkový salát",
           "price": "195 Kč",
           "isSoup": false
         }
@@ -57,25 +57,25 @@
       "items": [
         {
           "number": "",
-          "name": "0,25 l Cibulačka s bílým  vínem, slaninou a opečeným chlebem",
+          "name": "0,25 l Cibulačka s  bílým vínem, slaninou a opečeným chlebem",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "150 g Plněný paprikový lusk s  rajskou omáčkou a houskovým knedlíkem",
+          "name": "150 g Plněný paprikový  lusk s rajskou omáčkou a houskovým knedlíkem",
           "price": "185 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "120 g Kuřecí řízek Ondráš (kuřecí prso v bramboráku),  salát Coleslaw",
+          "name": "120 g Kuřecí řízek Ondráš (kuřecí prso v  bramboráku), salát Coleslaw",
           "price": "195 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "250 g Králík na černo (tradiční omáčka s perníkem, povidly, sušenými  švestkami a mandlemi) s domácími bramborovými šiškami",
+          "name": "250 g Králík na černo (tradiční omáčka s perníkem,  povidly, sušenými švestkami a mandlemi) s domácími bramborovými šiškami",
           "price": "275 Kč",
           "isSoup": false
         }
@@ -97,37 +97,37 @@
         },
         {
           "number": "1.",
-          "name": "Smažená vepřová kotleta plněná  uzeninou a sýrem, bramborové pyré 1a,3,7",
+          "name": "Smažená vepřová kotleta plněná uzeninou a sýrem, bramborové  pyré 1a,3,7",
           "price": "149 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "Zapečená kuřecí  prsa se slaninou a mozzarellou, hranolky 1a,7",
+          "name": "Zapečená kuřecí prsa se slaninou a mozzarellou,  hranolky 1a,7",
           "price": "149 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "Pečené kuřecí stehno  v sýrové omáčce, rýže 1a,7",
+          "name": "Pečené kuřecí stehno v sýrové omáčce, rýže  1a,7",
           "price": "139 Kč",
           "isSoup": false
         },
         {
           "number": "4.",
-          "name": "Bramborový guláš s houbami a  klobásou, chléb 1a",
+          "name": "Bramborový guláš  s houbami a klobásou, chléb 1a",
           "price": "139 Kč",
           "isSoup": false
         },
         {
           "number": "5.",
-          "name": "Zel. salát s balkánským sýrem, těstovinou a vejce, dressing, bageta  s pestem 1a,7,3",
+          "name": "Zel. salát s  balkánským sýrem, těstovinou a vejce, dressing, bageta s pestem 1a,7,3",
           "price": "179 Kč",
           "isSoup": false
         },
         {
           "number": "6.",
-          "name": "Těstoviny  s thajským kuřecím masem, sýr 1a,7",
+          "name": "Těstoviny s thajským kuřecím masem,  sýr 1a,7",
           "price": "139 Kč",
           "isSoup": false
         },
@@ -149,25 +149,25 @@
       "items": [
         {
           "number": "",
-          "name": "Polévka: Frankfurtská s  párkem",
+          "name": "Polévka: Frankfurtská s párkem",
           "price": "35 Kč",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "Špagety Carbonara s parmezánem",
+          "name": "Špagety  Carbonara s parmezánem",
           "price": "136 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "Smažené  žampiony s vařenými bramborami a tatarskou omáčkou",
+          "name": "Smažené žampiony s vařenými bramborami  a tatarskou omáčkou",
           "price": "136 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "Vepřový s klobáskou a červenou  cibulkou,hranolky",
+          "name": "Vepřový s klobáskou a  červenou cibulkou,hranolky",
           "price": "148 Kč",
           "isSoup": false
         },
@@ -185,13 +185,13 @@
         },
         {
           "number": "6.",
-          "name": "Mini zákusek (věneček,špička,větrník,kokoska)",
+          "name": "Mini zákusek  (věneček,špička,větrník,kokoska)",
           "price": "30 Kč",
           "isSoup": false
         },
         {
           "number": "7.",
-          "name": "Dezert:Čokoládový dort,,Pohádka\"se  šlehačkou",
+          "name": "Dezert:Čokoládový dort,,Pohádka\"se šlehačkou",
           "price": "93 Kč",
           "isSoup": false
         }
@@ -207,19 +207,19 @@
       "items": [
         {
           "number": "",
-          "name": "Smetanový bramborový krém s  italskou pancettou a pestem ze sušených rajčat\n\t1\n\t7\n\t9",
+          "name": "Smetanový bramborový krém  s italskou pancettou a pestem ze sušených rajčat\n\t1\n\t7\n\t9",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "1. 150g Filírovaná panenka sous vide marinovaná v rajčatovém pestě podávaná na pyré z dýně hokaido, grilovanou zeleninou a  pečenými francouzskými grenaillemi, petrželové pesto\n\t1\n\t3\n\t7",
+          "name": "1. 150g Filírovaná panenka sous vide  marinovaná v rajčatovém pestě podávaná na pyré z dýně hokaido, grilovanou zeleninou a pečenými francouzskými grenaillemi, petrželové pesto\n\t1\n\t3\n\t7",
           "price": "189 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "2.  150g Kuřecí sečuánská pánev s čerstvou zeleninou, bambusem a arašídy podávaná s dušenou jasmínovou rýží, bylinky\n\t4\n\t5\n\t6\n\t11",
+          "name": "2. 150g  Kuřecí sečuánská pánev s čerstvou zeleninou, bambusem a arašídy podávaná s dušenou jasmínovou rýží, bylinky\n\t4\n\t5\n\t6\n\t11",
           "price": "189 Kč",
           "isSoup": false
         }
