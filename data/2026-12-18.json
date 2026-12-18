@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T07:47:05.366Z",
+  "generatedAt": "2026-12-18T10:51:02.412Z",
   "restaurants": [
     {
       "id": "suzies",
@@ -11,37 +11,37 @@
       "items": [
         {
           "number": "",
-          "name": "Fazolová  polévka s uzeným a bramborem",
+          "name": "Fazolová polévka  s uzeným a bramborem",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "3 ks Domácí kynuté meruňkové knedlíky  podávané s rozšlehaným tvarohem s citronovou kůrou, máslem, cukrem a perníkem",
+          "name": "3 ks Domácí kynuté meruňkové knedlíky podávané s rozšlehaným tvarohem s citronovou kůrou, máslem, cukrem a perníkem",
           "price": "175 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "200g Vepřový grill kotlet gratinovaný poličanem a olomouckými tvarůžky, bramborové  hranolky a tatarská omáčka",
+          "name": "200g Vepřový grill kotlet gratinovaný  poličanem a olomouckými tvarůžky, bramborové hranolky a tatarská omáčka",
           "price": "179 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "200g  Řízečky z panenské svíčkové podávané se šťouchanými bramborami s pažitkou, zelný salát Coleslaw",
+          "name": "200g Řízečky z panenské svíčkové podávané  se šťouchanými bramborami s pažitkou, zelný salát Coleslaw",
           "price": "185 Kč",
           "isSoup": false
         },
         {
           "number": "4.",
-          "name": "200g Kuřecí prsní steak z grilu podávaný s teplou  nivovou omáčkou, opékanými grenaille brambůrkami ve slupce a grilovaným kukuřičným klasem se špetkou chilli a medu",
+          "name": "200g Kuřecí prsní steak z grilu  podávaný s teplou nivovou omáčkou, opékanými grenaille brambůrkami ve slupce a grilovaným kukuřičným klasem se špetkou chilli a medu",
           "price": "185 Kč",
           "isSoup": false
         },
         {
           "number": "5.",
-          "name": "150g Plzeňský hovězí guláš tažený na pivě, variace  houskových knedlíků a bramboráků, feferonka",
+          "name": "150g Plzeňský hovězí guláš tažený na pivě, variace houskových knedlíků a bramboráků,  feferonka",
           "price": "195 Kč",
           "isSoup": false
         }
@@ -57,25 +57,25 @@
       "items": [
         {
           "number": "",
-          "name": "0,25 l Česnečka s vejci a  slaninou",
+          "name": "0,25 l Česnečka s vejci  a slaninou",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "150 g Balkánské čevabčiči z hovězího a vepřového  masa s čubricou a grilovanou zeleninou (cuketa, paprika, červená cibule), brambory pečené s bylinkami, česnekem a balzamikovým octem",
+          "name": "150  g Balkánské čevabčiči z hovězího a vepřového masa s čubricou a grilovanou zeleninou (cuketa, paprika, červená cibule), brambory pečené s bylinkami, česnekem a balzamikovým octem",
           "price": "185 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "150 g Smetanová koprovka s vařeným  hovězím masem a houskovým knedlíkem",
+          "name": "150 g Smetanová koprovka s vařeným hovězím masem  a houskovým knedlíkem",
           "price": "195 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "250 g Králík na černo (tradiční omáčka s perníkem, povidly, sušenými švestkami a mandlemi) s domácími  bramborovými šiškami",
+          "name": "250 g Králík na černo (tradiční omáčka s perníkem, povidly, sušenými švestkami a mandlemi)  s domácími bramborovými šiškami",
           "price": "275 Kč",
           "isSoup": false
         }
@@ -91,13 +91,13 @@
       "items": [
         {
           "number": "",
-          "name": "Hovězí vývar s  knedlíčky a nudlemi 1a,3,9",
+          "name": "Hovězí  vývar s knedlíčky a nudlemi 1a,3,9",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "Smažený kuřecí  řízek, šťouchaný brambor, okurek 1a,3,7",
+          "name": "Smažený  kuřecí řízek, šťouchaný brambor, okurek 1a,3,7",
           "price": "149 Kč",
           "isSoup": false
         },
@@ -109,19 +109,19 @@
         },
         {
           "number": "3.",
-          "name": "Španělský  hovězí ptáček, rýže 1a,3",
+          "name": "Španělský hovězí  ptáček, rýže 1a,3",
           "price": "169 Kč",
           "isSoup": false
         },
         {
           "number": "4.",
-          "name": "Jelení svíčková  na smetaně, houskový knedlík 1a,3,7,9,10",
+          "name": "Jelení  svíčková na smetaně, houskový knedlík 1a,3,7,9,10",
           "price": "189 Kč",
           "isSoup": false
         },
         {
           "number": "5.",
-          "name": "BZM Zeleninový salát, smažené sýrové trio, dressing, pečivo 1a,3,7",
+          "name": "BZM Zeleninový salát,  smažené sýrové trio, dressing, pečivo 1a,3,7",
           "price": "179 Kč",
           "isSoup": false
         },
@@ -133,7 +133,7 @@
         },
         {
           "number": "7.",
-          "name": "200g VEPŘOVÝ STEAK Z KRKOVIČKY, ČESNEKOVÝ DIP, HRANOLKY  1a,7",
+          "name": "200g VEPŘOVÝ STEAK Z  KRKOVIČKY, ČESNEKOVÝ DIP, HRANOLKY 1a,7",
           "price": "179 Kč",
           "isSoup": false
         }
@@ -149,49 +149,49 @@
       "items": [
         {
           "number": "",
-          "name": "Polévka:  Česneková s opečenými chlebovými krutony",
+          "name": "Polévka: Česneková s opečenými  chlebovými krutony",
           "price": "35 Kč",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "Kuřecí kung-pao s dušenou  rýží",
+          "name": "Kuřecí kung-pao s  dušenou rýží",
           "price": "136 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "Gnocchi s kuřecím  masem a špenátem,parmazán",
+          "name": "Gnocchi  s kuřecím masem a špenátem,parmazán",
           "price": "136 Kč",
           "isSoup": false
         },
         {
           "number": "3.",
-          "name": "Vepřový špíz s klobáskou a červenou  cibulkou,hranolky",
+          "name": "Vepřový špíz  s klobáskou a červenou cibulkou,hranolky",
           "price": "148 Kč",
           "isSoup": false
         },
         {
           "number": "4.",
-          "name": "Tagliatelle s kuřecím  masem a smetanovou omáčkou",
+          "name": "Tagliatelle  s kuřecím masem a smetanovou omáčkou",
           "price": "157 Kč",
           "isSoup": false
         },
         {
           "number": "5.",
-          "name": "Pečený pstruh na másle a  tymiánu s vařenými bramborami,citron",
+          "name": "Pečený  pstruh na másle a tymiánu s vařenými bramborami,citron",
           "price": "172 Kč",
           "isSoup": false
         },
         {
           "number": "6.",
-          "name": "Mini  zákusek (věneček,špička,větrník,kokoska)",
+          "name": "Mini zákusek  (věneček,špička,větrník,kokoska)",
           "price": "30 Kč",
           "isSoup": false
         },
         {
           "number": "7.",
-          "name": "Dezert:Čokoládový dort,,Pohádka\"se šlehačkou",
+          "name": "Dezert:Čokoládový  dort,,Pohádka\"se šlehačkou",
           "price": "93 Kč",
           "isSoup": false
         }
@@ -207,19 +207,19 @@
       "items": [
         {
           "number": "",
-          "name": "Frankfurtská  polévka s párkem a bramborem\n\t1\n\t3\n\t7\n\t9",
+          "name": "Frankfurtská polévka s párkem a  bramborem\n\t1\n\t3\n\t7\n\t9",
           "price": "",
           "isSoup": true
         },
         {
           "number": "1.",
-          "name": "1. 150g Mexická quesadilla plněná trhaným BBQ vepřovým masem a hromadou sýru, podáváme s pečenými brambory a dipem z  uzených jalapeno papriček\n\t1\n\t7",
+          "name": "1. 150g Mexická quesadilla plněná  trhaným BBQ vepřovým masem a hromadou sýru, podáváme s pečenými brambory a dipem z uzených jalapeno papriček\n\t1\n\t7",
           "price": "189 Kč",
           "isSoup": false
         },
         {
           "number": "2.",
-          "name": "2. 150g Vietnamská Bun Cha (marinované vepřové  maso připravené na grilu podávané s rýžovými nudlemi, salátem, zálivkou, cibulkou a chilli omáčkou) sypané bylinkami\n\t1\n\t3\n\t7",
+          "name": "2. 150g Vietnamská Bun Cha (marinované  vepřové maso připravené na grilu podávané s rýžovými nudlemi, salátem, zálivkou, cibulkou a chilli omáčkou) sypané bylinkami\n\t1\n\t3\n\t7",
           "price": "189 Kč",
           "isSoup": false
         }
