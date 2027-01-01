@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T09:21:10.604Z",
+  "restaurants": [
+    {
+      "id": "suzies",
+      "name": "Suzie's Steak Pub",
+      "menickaId": 3830,
+      "url": "https://www.menicka.cz/3830-suzies-steak-pub.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "31. 12. -3. 1. 2027 bude naše restaurace uzavřena❤️ DĚKUJEME VÁM ZA ROK 2026 ❤️Milí hosté, rok 2026 se pomalu chýlí ke konci a my bychom Vám chtěli z celého srdce poděkovat za Vaši přízeň, důvěru a každou návštěvu naší restaurace.",
+          "price": "",
+          "isSoup": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "seminar",
+      "name": "Hostinec U Semináru",
+      "menickaId": 3197,
+      "url": "https://www.menicka.cz/3197-hostinec-u-seminaru.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "1.",
+          "name": "Nový rok - zavřeno",
+          "price": "",
+          "isSoup": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "kormidlo",
+      "name": "U Kormidla",
+      "menickaId": 6690,
+      "url": "https://www.menicka.cz/6690-u-kormidla.html",
+      "type": "menicka",
+      "items": [],
+      "error": null
+    },
+    {
+      "id": "laguna",
+      "name": "Restaurace Laguna",
+      "menickaId": 2701,
+      "url": "https://www.menicka.cz/2701-restaurace-laguna.html",
+      "type": "menicka",
+      "items": [
+        {
+          "number": "",
+          "name": "Zavřeno",
+          "price": "",
+          "isSoup": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "garden",
+      "name": "Garden Food Concept",
+      "menickaId": 6361,
+      "url": "https://www.menicka.cz/6361-garden-food-concept.html",
+      "type": "menicka",
+      "items": [],
+      "error": null
+    }
+  ]
+}
